@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1048250835653",
+    "firebase_url": "https://garden-guardian-b76e5-default-rtdb.firebaseio.com",
+    "project_id": "garden-guardian-b76e5",
+    "storage_bucket": "garden-guardian-b76e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048250835653:android:cc2e590bcc31c4311246ac",
+        "android_client_info": {
+          "package_name": "com.example.garden_guard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWyktQO8cDCTdExOdqi52UdvC_UygJhFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
